@@ -1,0 +1,85 @@
+/* Whole booking page */
+.booking-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+  color: white; /* So text is readable */
+}
+
+/* Card container (transparent) */
+.booking-card {
+  background: rgba(255, 255, 255, 0.1); /* transparent */
+  backdrop-filter: blur(6px);           /* soft blur effect */
+  -webkit-backdrop-filter: blur(6px);
+  padding: 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Title */
+.booking-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Form layout */
+.booking-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-form label {
+  margin-top: 12px;
+  margin-bottom: 5px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Transparent inputs */
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  outline: none;
+  font-size: 14px;
+}
+
+.booking-form input::placeholder,
+.booking-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Textarea height */
+.booking-form textarea {
+  min-height: 80px;
+  resize: none;
+}
+
+/* Button */
+.submit-btn {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  background-color: #ff4081;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #e60067;
+}

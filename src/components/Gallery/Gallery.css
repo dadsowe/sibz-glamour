@@ -1,0 +1,122 @@
+.gallery-container {
+  width: 100%;
+  padding: 40px 20px;
+  background: #faf7f7;
+}
+
+/* Section Title */
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #c06;
+}
+
+/* Sections */
+.gallery-section {
+  margin-bottom: 60px;
+}
+
+/* Grid Layout */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  justify-items: center; /* centers the cards */
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: 0.3s ease;
+  width: 100%;
+  max-width: 280px; /* ensures cards don't stretch too much */
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Card Image */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* Card Text */
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cards-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+  }
+
+  .card img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .card img {
+    height: 140px;
+  }
+}
+
+
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 75px; /* increased spacing between cards */
+  justify-items: center;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 280px;
+  cursor: pointer; /* indicates it can be clicked */
+}
+
+/* Hover/Click effect */
+.card:hover {
+  transform: scale(1.05); /* expand on hover */
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Optional: expand on click (toggle) with JS */
+.card.active {
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,197 @@
+/* =========================
+   About Page Container
+========================= */
+.about-container {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 2rem;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================
+   Hero Section
+========================= */
+.about-hero {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  color: #d63384;
+  margin-bottom: 0.5rem;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+}
+
+.about-hero p {
+  font-size: 1.3rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* =========================
+   Mission / Vision / Values Cards
+========================= */
+.about-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.about-cards .card {
+  flex: 1 1 30%;
+  background: white;
+  padding: 2rem 1.5rem;
+  border-radius: 25px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-cards .card:hover {
+  transform: translateY(-10px) rotate(-1deg);
+  box-shadow: 0 20px 35px rgba(0,0,0,0.2);
+}
+
+/* Icon Circle for Cards */
+.about-cards .card .icon {
+  font-size: 2.8rem;
+  background: #d63384;
+  color: #fff;
+  width: 80px;
+  height: 80px;
+  line-height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 1.2rem;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.about-cards .card:hover .icon {
+  transform: scale(1.3) rotate(10deg);
+  background: #ff7eb9;
+}
+
+.about-cards h2 {
+  font-size: 1.6rem;
+  color: #d63384;
+  margin-bottom: 0.8rem;
+}
+
+.about-cards p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  padding: 0 0.5rem;
+}
+
+/* Responsive for Cards */
+@media (max-width: 900px) {
+  .about-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-cards .card {
+    width: 90%;
+  }
+}
+
+/* =========================
+   Team Section
+========================= */
+.about-team {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.about-team h2 {
+  color: #d63384;
+  font-size: 2.2rem;
+  margin-bottom: 2.5rem;
+}
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.team-member {
+  background: #fff;
+  border-radius: 20px;
+  padding: 1rem;
+  width: 240px;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-member:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.2);
+}
+
+.team-member img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px 20px 0 0;
+  margin-bottom: 1rem;
+}
+
+.team-member h3 {
+  margin: 0.5rem 0 0.3rem;
+  color: #d63384;
+  font-size: 1.2rem;
+}
+
+.team-member p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* =========================
+   Quote Section
+========================= */
+.about-quote {
+  text-align: center;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: #d63384;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.about-quote::before,
+.about-quote::after {
+  content: '"';
+  font-size: 2rem;
+  color: #ff7eb9;
+  position: absolute;
+  top: -10px;
+}
+
+.about-quote::before {
+  left: -20px;
+}
+
+.about-quote::after {
+  right: -20px;
+}
+
+/* =========================
+   Page Background
+========================= */
+body.about-page {
+  background: linear-gradient(135deg, #ffe6f0, #fff0f5);
+  min-height: 100vh;
+  padding: 3rem 0;
+}

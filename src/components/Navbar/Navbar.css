@@ -1,0 +1,100 @@
+.navbar {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  /* background-color: rgba(255, 255, 255, 0.95); */
+  background: linear-gradient(90deg, #f4b4d1 0%, #c65b8d 100%);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #c65b8d;
+  text-transform: uppercase;
+  text-shadow: 
+    2px 2px 10px rgba(198, 91, 141, 0.6),
+    0 0 25px rgba(244, 180, 209, 0.8),
+    0 0 40px rgba(255, 255, 255, 0.6);
+  animation: glowText 3s ease-in-out infinite alternate;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: white;
+}
+
+.book-now-btn {
+  background-color: #f4b4d1;
+  padding: 8px 15px;
+  border-radius: 25px;
+  color: #fff !important;
+}
+
+.book-now-btn:hover {
+  background-color: #e193b7;
+}
+
+/* Mobile Menu */
+.mobile-menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-links-mobile {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: rgba(255, 255, 255, 0.95);
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .mobile-menu-icon {
+    display: block;
+  }
+}
+
+
+/* Navbar.css */
+
+.logo a {
+  text-decoration: none; /* remove underline */
+  color: #fff;           /* or whatever your logo color is */
+  font-size: 1.8rem;     /* adjust as needed */
+  font-weight: bold;
+}
+
