@@ -1,0 +1,40 @@
+{
+  "files": {
+    "main.css": "/sibz-glamour/static/css/main.16c7ad85.css",
+    "main.js": "/sibz-glamour/static/js/main.f4dd943b.js",
+    "static/media/african001.jpg": "/sibz-glamour/static/media/african001.432a589f4a37f610a032.jpg",
+    "static/media/men001.jpg": "/sibz-glamour/static/media/men001.2eba5cb4dc882366f02f.jpg",
+    "static/media/makeup1.jpg": "/sibz-glamour/static/media/makeup1.5226a535618a9c2ec7c0.jpg",
+    "static/media/menhair005.jpg": "/sibz-glamour/static/media/menhair005.3144460ec1e5578932ba.jpg",
+    "static/media/bg.jpg": "/sibz-glamour/static/media/bg.653de693d38e613a1c97.jpg",
+    "static/media/braid001.jpg": "/sibz-glamour/static/media/braid001.108fb4bd240aa258a6c1.jpg",
+    "static/media/african1.jpg": "/sibz-glamour/static/media/african1.2213ac2d08d000e30e60.jpg",
+    "static/media/nail002.jpg": "/sibz-glamour/static/media/nail002.089cef2aa58aff9521e0.jpg",
+    "static/media/nails1.jpg": "/sibz-glamour/static/media/nails1.089cef2aa58aff9521e0.jpg",
+    "static/media/saloon1.jpg": "/sibz-glamour/static/media/saloon1.e1e461a81a24022a3228.jpg",
+    "static/media/makeup002.jpg": "/sibz-glamour/static/media/makeup002.95bec640d5de5d46510a.jpg",
+    "static/media/nail004.jpg": "/sibz-glamour/static/media/nail004.b1ceaf4d148fe60bd4ef.jpg",
+    "static/media/hair4.jpg": "/sibz-glamour/static/media/hair4.3b55d10282b496999600.jpg",
+    "static/media/makeup004.jpg": "/sibz-glamour/static/media/makeup004.47cf28be250cf99ddb02.jpg",
+    "static/media/menhair003.jpg": "/sibz-glamour/static/media/menhair003.7d0423fa6550893cc7e2.jpg",
+    "static/media/nail001.jpg": "/sibz-glamour/static/media/nail001.c9381f578c28117f3bd7.jpg",
+    "static/media/menhair002.jpg": "/sibz-glamour/static/media/menhair002.f9ca842c8c962d8da7bf.jpg",
+    "static/media/tools.jpg": "/sibz-glamour/static/media/tools.0094af4a7a2235cda9ac.jpg",
+    "static/media/makeup2.jpg": "/sibz-glamour/static/media/makeup2.c07c568d407dee692691.jpg",
+    "static/media/makeup005.jpg": "/sibz-glamour/static/media/makeup005.2dd0eb9a5ef7a6022841.jpg",
+    "static/media/braid004.jpg": "/sibz-glamour/static/media/braid004.609c4215440de8346eba.jpg",
+    "static/media/makeup003.jpg": "/sibz-glamour/static/media/makeup003.927543907e0103a1376b.jpg",
+    "static/media/braid003.jpg": "/sibz-glamour/static/media/braid003.995721dc6d7f89177279.jpg",
+    "static/media/tools2.jpg": "/sibz-glamour/static/media/tools2.094d0bdd522a8962f19b.jpg",
+    "static/media/braid002.jpg": "/sibz-glamour/static/media/braid002.ba0c0fd1129401b873d4.jpg",
+    "static/media/nail003.jpg": "/sibz-glamour/static/media/nail003.c28782f23418a483178f.jpg",
+    "static/media/nailproducts.jpg": "/sibz-glamour/static/media/nailproducts.bfbba838fa862a7d5c0a.jpg",
+    "index.html": "/sibz-glamour/index.html",
+    "main.16c7ad85.css.map": "/sibz-glamour/static/css/main.16c7ad85.css.map",
+    "main.f4dd943b.js.map": "/sibz-glamour/static/js/main.f4dd943b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.16c7ad85.css",
+    "static/js/main.f4dd943b.js"
+  ]
+}
